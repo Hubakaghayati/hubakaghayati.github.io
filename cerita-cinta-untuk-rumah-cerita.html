@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sebuah renungan tentang anugerah cinta dari Tuhan, kehidupan, belajar memberi, mencintai sesama, dan pulang membawa cinta.">
+  <meta name="author" content="Hubakaghayati">
+  <title>Cerita Cinta Untuk Rumah Cerita — Hubakaghayati</title>
+
+  <style>
+    :root{
+      --bg:#0d0d0f;
+      --bg2:#151518;
+      --text:#f5f2eb;
+      --muted:#aaa6a0;
+      --line:rgba(255,255,255,.12);
+      --accent:#d8b477;
+      --accent2:#f0d6a5;
+      --max:1050px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      background:
+        radial-gradient(circle at 80% 10%, rgba(216,180,119,.12), transparent 32%),
+        linear-gradient(180deg,#101012 0%,#0b0b0d 100%);
+      color:var(--text);
+      font-family:Georgia,"Times New Roman",serif;
+      line-height:1.7;
+    }
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(92%,var(--max));margin:auto}
+
+    nav{
+      position:sticky;top:0;z-index:10;
+      backdrop-filter:blur(14px);
+      background:rgba(13,13,15,.78);
+      border-bottom:1px solid var(--line);
+    }
+    .navin{
+      min-height:68px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+    }
+    .brand{
+      font-family:Arial,Helvetica,sans-serif;
+      font-weight:700;
+      letter-spacing:2px;
+      font-size:18px;
+    }
+    .links{
+      display:flex;
+      gap:24px;
+      font-family:Arial,Helvetica,sans-serif;
+      font-size:13px;
+    }
+    .links a{color:#d7d3cc}
+    .links a:hover{color:var(--accent2)}
+
+    .banner{
+      width:100%;
+      display:block;
+      height:auto;
+      max-height:560px;
+      object-fit:cover;
+      object-position:center;
+      margin:0 auto;
+      border-bottom:1px solid var(--line);
+    }
+    .page-head{
+      text-align:center;
+      padding:48px 0 42px;
+    }
+    .eyebrow{
+      color:var(--accent2);
+      font-family:Arial,Helvetica,sans-serif;
+      text-transform:uppercase;
+      letter-spacing:4px;
+      font-size:11px;
+    }
+    h1{
+      font-family:Arial,Helvetica,sans-serif;
+      font-size:clamp(32px,6vw,58px);
+      letter-spacing:-2px;
+      line-height:1.08;
+      margin:16px 0;
+    }
+    .subtitle{
+      color:#ddd7ce;
+      font-size:clamp(17px,2.5vw,22px);
+      max-width:760px;
+      margin:0 auto;
+    }
+    .article{
+      max-width:790px;
+      margin:0 auto;
+      padding:0 0 76px;
+    }
+    .article p{
+      color:#ded9d1;
+      font-size:17px;
+      line-height:1.9;
+      margin:0 0 18px;
+    }
+    .article h2{
+      font-family:Arial,Helvetica,sans-serif;
+      color:var(--accent2);
+      font-size:clamp(23px,3.5vw,30px);
+      line-height:1.25;
+      margin:54px 0 22px;
+      padding-top:24px;
+      border-top:1px solid var(--line);
+    }
+    .article .closing-line{
+      color:#f0d6a5;
+      text-align:center;
+      font-size:clamp(19px,3vw,24px);
+      line-height:1.6;
+      margin:14px 0;
+    }
+    .closing{
+      margin-top:48px;
+      padding:32px 22px;
+      border:1px solid var(--line);
+      border-radius:18px;
+      background:linear-gradient(145deg,rgba(216,180,119,.09),rgba(255,255,255,.02));
+    }
+    .back-link{
+      display:inline-block;
+      margin-top:30px;
+      color:var(--accent2);
+      font-family:Arial,Helvetica,sans-serif;
+      font-size:13px;
+    }
+    footer{
+      padding:32px 0 45px;
+      text-align:center;
+      color:#777;
+      font-family:Arial,Helvetica,sans-serif;
+      font-size:12px;
+      border-top:1px solid var(--line);
+    }
+
+    @media (max-width:1000px){
+      .navin{
+        flex-direction:column;
+        align-items:center;
+        gap:14px;
+        padding:14px 0 16px;
+      }
+      .brand{font-size:18px;letter-spacing:2px}
+      .links{
+        width:100%;
+        display:grid;
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:12px 10px;
+        justify-items:center;
+        align-items:center;
+        text-align:center;
+      }
+      .links a{width:100%;white-space:nowrap;font-size:14px}
+      .article{width:min(88%,790px)}
+      .banner{max-height:420px}
+    }
+    @media (max-width:420px){
+      .wrap{width:min(90%,var(--max))}
+      .links{gap:11px 6px}
+      .links a{font-size:13px}
+      .page-head{padding:36px 0 30px}
+      .article p{font-size:16px;line-height:1.85}
+      .banner{max-height:300px}
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <div class="wrap navin">
+      <a class="brand" href="index.html">HUBAKAGHAYATI</a>
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="rumah-cerita.html">Rumah Cerita</a>
+        <a href="100-tetes-kecil.html">100 Tetes Kecil</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <img class="banner" src="cerita-cinta-rumah-cerita-banner.jpg"
+         alt="Suasana kebersamaan penuh cinta di Rumah Cerita">
+
+    <header class="page-head">
+      <div class="wrap">
+        <div class="eyebrow">Reflection • Humanity • Hope • Life • Love</div>
+        <h1>Cerita Cinta Untuk Rumah Cerita</h1>
+        <p class="subtitle">Sebuah Renungan tentang Kehidupan, Memberi, dan Pulang Membawa Cinta</p>
+      </div>
+    </header>
+
+    <article class="article">
+      <p>Kita sering berbicara tentang cinta. Tentang bagaimana mencintai dan dicintai, tentang menemukan seseorang yang bisa menyayangi kita, tentang keinginan untuk dimengerti, diperhatikan, dan diterima.</p>
+      <p>Namun, pernahkah kita berhenti sejenak dan bertanya: dari mana sebenarnya cinta itu berasal?</p>
+      <p>Mungkin jawabannya sederhana.</p>
+      <p>Kita diberi cinta oleh Tuhan, sehingga kita mampu saling mencintai.</p>
+      <p>Sebelum kita mengenal dunia, sebelum kita memahami arti kasih sayang, bahkan sebelum kita mampu mengucapkan sepatah kata pun, cinta telah lebih dahulu hadir dalam kehidupan kita.</p>
+      <p>Kita dilahirkan dalam keadaan tidak berdaya. Ada tangan yang menggendong, ada hati yang menjaga, ada seseorang yang terjaga ketika kita menangis, dan ada kasih yang membuat kita mampu melewati hari-hari pertama kehidupan.</p>
+      <p>Kita tumbuh karena cinta.</p>
+      <p>Kita belajar mengenal kehidupan melalui cinta. Kita mengenal kelembutan dari sebuah pelukan, pengorbanan dari kasih seorang ibu, ketulusan dari perhatian seseorang, dan kesetiaan dari mereka yang tetap tinggal ketika keadaan tidak selalu mudah.</p>
+      <p>Kemudian kita tumbuh dewasa.</p>
+      <p>Kita mulai mengenal berbagai bentuk cinta. Kita mencintai orang tua, saudara, pasangan, anak-anak, sahabat, bahkan orang-orang yang tidak memiliki hubungan apa pun dengan kita.</p>
+      <p>Kita menyadari bahwa cinta ternyata memiliki begitu banyak wajah.</p>
+      <p>Ada cinta yang hadir dalam sebuah keluarga. Ada cinta yang tumbuh di antara dua manusia. Ada cinta yang tidak membutuhkan kata-kata. Ada pula cinta yang hadir dalam bentuk kepedulian kepada seseorang yang bahkan tidak kita kenal.</p>
+      <p>Terkadang, kita melihat seseorang sedang kesusahan, lalu hati kita tergerak untuk menolongnya. Kita tidak mengenalnya, tidak mengetahui latar belakangnya, bahkan mungkin tidak akan pernah bertemu dengannya lagi.</p>
+      <p>Namun, kita ingin meringankan bebannya.</p>
+      <p>Barangkali itulah salah satu keindahan cinta yang dianugerahkan Tuhan kepada manusia. Cinta tidak selalu membutuhkan hubungan, kesamaan, atau kepentingan. Ia dapat melampaui batas-batas yang diciptakan manusia.</p>
+      <h2>Dari Menerima Menjadi Memberi</h2>
+      <p>Namun, dalam perjalanan kehidupan, kita sering kali terlalu sibuk berharap.</p>
+      <p>Kita berharap diberi perhatian, berharap dimengerti, berharap disayangi, dan berharap dicintai.</p>
+      <p>Kita menginginkan seseorang hadir untuk kita, tetapi terkadang lupa untuk hadir bagi orang lain.</p>
+      <p>Kita ingin dipahami, tetapi belum tentu berusaha memahami. Kita ingin diperhatikan, tetapi terkadang tidak menyadari bahwa ada orang lain yang sedang membutuhkan perhatian kita.</p>
+      <p>Mungkin sudah waktunya kita mengubah cara pandang terhadap cinta.</p>
+      <p>Kita tidak perlu terus-menerus berharap ingin diberi. Belajarlah untuk selalu ingin memberi.</p>
+      <p>Kita tidak perlu terus-menerus berharap ingin dicintai. Belajarlah untuk selalu memiliki cinta dan membagikannya kepada sesama.</p>
+      <p>Sebab, cinta tidak seharusnya hanya menjadi sesuatu yang kita cari, tetapi juga sesuatu yang kita hadirkan.</p>
+      <p>Jangan menunggu seseorang berbuat baik agar kita mulai berbuat baik.</p>
+      <p>Jangan menunggu dunia menjadi damai untuk mulai menebarkan kedamaian.</p>
+      <p>Jangan menunggu seseorang mengulurkan tangan ketika kita sendiri mampu mengulurkannya.</p>
+      <p>Berikan perhatian meskipun tidak selalu mendapat perhatian. Berbuat baiklah meskipun tidak selalu mendapat pujian. Berikan cinta tanpa menjadikannya alat untuk menuntut balasan.</p>
+      <p>Bukan berarti kita tidak boleh berharap mendapatkan cinta. Bukan pula berarti kita harus mengabaikan diri sendiri atau membiarkan diri disakiti.</p>
+      <p>Tetapi jangan sampai keinginan untuk menerima membuat kita kehilangan kemampuan untuk memberi.</p>
+      <p>Karena ada kebahagiaan yang tidak selalu datang dari apa yang kita terima, melainkan dari apa yang berhasil kita berikan.</p>
+      <h2>Cinta yang Melampaui Diri Sendiri</h2>
+      <p>Cinta bukan hanya tentang dua manusia yang saling memiliki.</p>
+      <p>Cinta juga tentang bagaimana kita memperlakukan kehidupan.</p>
+      <p>Tentang bagaimana kita menghargai orang lain, menjaga alam, menyayangi makhluk hidup, menghormati perbedaan, dan tidak menjadikan kekuasaan sebagai alasan untuk menyakiti.</p>
+      <p>Kita mungkin berbeda dalam bahasa, bangsa, keyakinan, warna kulit, dan jalan kehidupan.</p>
+      <p>Tetapi bukankah kita sama-sama mengenal rasa sakit? Sama-sama membutuhkan kasih sayang? Sama-sama ingin hidup dengan tenang dan damai?</p>
+      <p>Lalu, mengapa perbedaan harus menjadi alasan untuk saling membenci?</p>
+      <p>Jika cinta adalah anugerah Tuhan, seharusnya cinta tidak berhenti pada kelompok kita sendiri.</p>
+      <p>Ia harus mengalir lebih jauh.</p>
+      <p>Kepada mereka yang berbeda dengan kita. Kepada mereka yang tidak mampu membalas kebaikan kita. Kepada mereka yang sedang kehilangan harapan. Bahkan kepada kehidupan yang tidak mampu mengucapkan terima kasih.</p>
+      <p>Mungkin dunia tidak membutuhkan lebih banyak manusia yang pandai berbicara tentang cinta.</p>
+      <p>Dunia membutuhkan lebih banyak manusia yang bersedia mempraktikkannya.</p>
+      <p>Manusia yang tidak hanya ingin dicintai, tetapi juga ingin menjadi sumber cinta bagi kehidupan di sekitarnya.</p>
+      <h2>Ketika Tiba Waktunya Pulang</h2>
+      <p>Suatu hari nanti, perjalanan kita akan sampai pada akhirnya.</p>
+      <p>Kita akan meninggalkan rumah, pekerjaan, jabatan, kekayaan, dan segala sesuatu yang selama ini kita perjuangkan.</p>
+      <p>Apa yang kita bangun dengan susah payah mungkin akan diteruskan oleh orang lain. Apa yang kita miliki mungkin akan berpindah tangan. Nama kita mungkin perlahan terlupakan oleh waktu.</p>
+      <p>Pada akhirnya, tidak ada satu pun dari semua itu yang dapat kita bawa dalam genggaman.</p>
+      <p>Lalu, apa yang tersisa dari perjalanan kehidupan kita?</p>
+      <p>Mungkin jawabannya ada pada cinta yang pernah kita berikan.</p>
+      <p>Pada seseorang yang pernah kita hibur ketika bersedih.</p>
+      <p>Pada tangan yang pernah kita ulurkan ketika ada yang membutuhkan.</p>
+      <p>Pada hati yang pernah kita kuatkan ketika hampir kehilangan harapan.</p>
+      <p>Pada kehidupan yang menjadi lebih baik karena kehadiran kita.</p>
+      <p>Kita mungkin tidak pernah mengetahui seberapa jauh kebaikan yang pernah kita lakukan akan berjalan.</p>
+      <p>Mungkin sebuah pertolongan kecil yang kita berikan hari ini akan menjadi kekuatan bagi seseorang untuk menjalani kehidupannya esok hari.</p>
+      <p>Mungkin sebuah kata yang menenangkan akan terus diingat oleh seseorang, bahkan setelah kita tiada.</p>
+      <p>Dan mungkin cinta yang kita bagikan akan diteruskan oleh orang lain kepada kehidupan berikutnya.</p>
+      <p>Dengan begitu, cinta tidak benar-benar berakhir bersama kepergian kita.</p>
+      <p>Ia terus hidup melalui kebaikan yang pernah kita tanamkan.</p>
+      <h2>Pulang Membawa Cinta</h2>
+      <p>Sekarang, mari kita kembali mengingat dari mana semuanya bermula.</p>
+      <p>Kita tidak pernah meminta untuk dilahirkan, tetapi Tuhan menghadirkan kita ke dunia dengan anugerah kehidupan.</p>
+      <p>Kita menerima cinta, kemudian belajar mencintai.</p>
+      <p>Kita menerima kebaikan, kemudian belajar berbuat baik.</p>
+      <p>Kita menerima kasih sayang, kemudian belajar menyayangi.</p>
+      <p>Maka, bukankah sudah sepatutnya kita menjalani kehidupan dengan meneruskan semua anugerah itu?</p>
+      <p>Jangan habiskan hidup hanya untuk mengumpulkan sesuatu yang kelak harus kita tinggalkan.</p>
+      <p>Jangan terlalu sibuk mencari siapa yang akan mencintai kita, sampai lupa bahwa ada begitu banyak kehidupan yang bisa kita cintai.</p>
+      <p>Jangan biarkan cinta yang telah Tuhan anugerahkan berhenti hanya di dalam diri kita.</p>
+      <p>Biarkan ia mengalir melalui perkataan, perbuatan, kepedulian, dan setiap kebaikan yang kita lakukan.</p>
+      <p>Sebab, mungkin itulah salah satu cara terbaik untuk mensyukuri kehidupan.</p>
+      <p>Bukan hanya dengan mengucapkan terima kasih karena telah menerima cinta, tetapi juga dengan meneruskan cinta itu kepada sesama.</p>
+      <p>Dan ketika suatu hari nanti perjalanan ini harus berakhir, semoga kita tidak pulang hanya dengan membawa cerita tentang apa yang pernah kita miliki.</p>
+      <p>Semoga kita pulang dengan membawa cerita tentang cinta yang pernah kita berikan.</p>
+      <p>Karena kita hidup terlahir dengan cinta, maka pulang pun harus membawa cinta.</p>
+      <p class="closing-line">Kita datang membawa cinta.</p>
+      <p class="closing-line">Kita menjalani kehidupan dengan cinta.</p>
+      <p class="closing-line">Kita membagikan cinta kepada sesama.</p>
+      <p class="closing-line">Dan ketika tiba waktunya pulang, biarlah cinta menjadi sesuatu yang kita bawa kembali kepada-Nya.</p>
+
+      <a class="back-link" href="index.html">← Kembali ke Hubakaghayati</a>
+    </article>
+  </main>
+
+  <footer>
+    © 2026 Hubakaghayati. Songs, stories, and reflections.
+  </footer>
+</body>
+</html>
